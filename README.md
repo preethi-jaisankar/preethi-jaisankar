@@ -2,68 +2,44 @@ Hi, I'm Preethi J
 
 M.Tech Software Engineering | Aspiring Software Engineer
 
-About Me
+ABOUT ME
 
-- Pre-final-year M.Tech Software Engineering student.
-- Interested in Software Development, AI/ML, Full-Stack Development and Cloud Computing.
-- Building practical software projects with a focus on testing, reliability and maintainability.
-- Open to internship and entry-level software engineering opportunities.
+I am an M.Tech Software Engineering student interested in Software Development, Artificial Intelligence, Machine Learning, Full-Stack Development and Cloud Computing.
 
-Technical Skills
+I am building practical software projects with a focus on reliability, testing and maintainability.
 
-Category - Technologies 
-Programming - Python 
-Backend Development - FastAPI, REST APIs 
-Frontend Development - Streamlit 
-Artificial Intelligence - RAG, LLMs, NLP, Sentence Transformers 
-Vector Search - FAISS, Semantic Search 
-AI Tools - Ollama, Qwen 2.5, Hugging Face 
-DevOps - Docker, Docker Compose 
-Testing - Pytest 
-Developer Tools - Git, GitHub, VS Code 
+TECHNICAL SKILLS
 
-Featured Project
+- Programming: Python
+- Backend Development: FastAPI, REST APIs
+- Frontend Development: Streamlit
+- Artificial Intelligence: RAG, LLMs, NLP
+- Vector Search: FAISS, Sentence Transformers
+- AI Tools: Ollama, Qwen 2.5, Hugging Face
+- DevOps: Docker, Docker Compose
+- Testing: Pytest
+- Developer Tools: Git, GitHub, VS Code
 
-AI Document Intelligence & Research Assistant
+FEATURED PROJECT
 
-An AI-powered document analysis application using Retrieval-Augmented Generation and local language models.
+AI Document Intelligence and Research Assistant
 
-Key Features
+An AI-powered document analysis application featuring:
 
-- PDF processing and automatic text extraction
-- Semantic search using sentence embeddings
-- Persistent FAISS vector storage
-- AI question answering with retrieved source references
-- AI document summarization
+- PDF processing and text extraction
+- Semantic search
+- Persistent vector storage
+- AI question answering with source references
+- Document summarization
 - Eight FastAPI REST endpoints
 - Interactive Streamlit interface
-- Docker-based local deployment
-- 70 automated tests passed
+- Docker containerization
+- 70 successfully passed automated tests
 
-[View Project Repository](https://github.com/preethi-jaisankar/AI-Document-Intelligence)
+Project Repository:
 
-Currently Learning
+https://github.com/preethi-jaisankar/AI-Document-Intelligence
 
-- Data Structures and Algorithms
-- Java and Spring Boot
-- Machine Learning
-- Full-Stack Development
-- Cloud Computing and DevOps
-- Software System Design
+CAREER OBJECTIVE
 
-Career Interests
-
-- Software Development Engineer
-- Python Developer
-- Backend Developer
-- Full-Stack Developer
-- AI/ML Engineer
-- Cloud and DevOps Engineer
-
-Connect With Me
-
-[GitHub](https://github.com/preethi-jaisankar)
-
-
-
-Building practical software projects and continuously improving my engineering skills.
+Seeking internship and entry-level software engineering opportunities to apply my technical knowledge, solve real-world problems and develop reliable software applications.
